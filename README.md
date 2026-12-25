@@ -4,7 +4,7 @@ Alle amtlich festgelegten Schulferien und alle gesetzlichen Feiertage in NRW als
 
 *School holidays and public holidays in North Rhine-Westphalia, Germany, 2025–2030, as CSV, JSON and iCalendar. Licence: CC BY 4.0.*
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25629473.svg)](https://doi.org/10.5281/zenodo.25629473)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25629472.svg)](https://doi.org/10.5281/zenodo.25629472)
 
 Fassung 1.0.0, Stand 25.12.2026. Zusammengestellt von [Ferien NRW](https://ferien-nrw.com/). Kein Angebot einer Behörde.
 
@@ -69,6 +69,8 @@ Die Feiertage werden zusätzlich mit einer zweiten, unabhängigen Berechnung ver
 In wissenschaftlichen Arbeiten bitte mit DOI:
 
 > Assai, Hubert (2026): Schulferien und gesetzliche Feiertage in Nordrhein-Westfalen 2025 bis 2030. Fassung 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.25629473
+
+Diese DOI gehört zur Fassung 1.0.0. Auf die jeweils neueste Fassung führt https://doi.org/10.5281/zenodo.25629472.
 
 Die Lizenz gilt nur für diesen Datensatz, nicht für die Website, ihre Texte, Kalenderbilder und PDF-Dateien. Die amtlichen Termine selbst sind frei.
 
