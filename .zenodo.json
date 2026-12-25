@@ -1,0 +1,35 @@
+{
+  "title": "Schulferien und gesetzliche Feiertage in Nordrhein-Westfalen 2025 bis 2030",
+  "upload_type": "dataset",
+  "description": "<p>Alle amtlich festgelegten Schulferien (27 Zeiträume, Weihnachten 2024/25 bis Sommer 2030) und alle 66 gesetzlichen Feiertage der Jahre 2025 bis 2030 in Nordrhein-Westfalen als CSV, JSON und iCalendar, dazu die Zahl der beweglichen Ferientage je Schuljahr. Grundlage: Ferienordnung NRW (BASS 12-65 Nr. 1) und Feiertagsgesetz NW. Zusammengestellt von Ferien NRW, kein Angebot einer Behörde.</p><p>School holidays and public holidays in North Rhine-Westphalia, Germany, 2025–2030.</p>",
+  "creators": [
+    {
+      "name": "Assai, Hubert",
+      "affiliation": "Ferien NRW (ferien-nrw.com)"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "language": "deu",
+  "keywords": [
+    "Schulferien",
+    "Ferientermine",
+    "Feiertage",
+    "Nordrhein-Westfalen",
+    "NRW",
+    "school holidays",
+    "public holidays",
+    "Germany"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://bass.schule.nrw/19662.htm",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "https://ferien-nrw.com/schulferien-nrw/",
+      "relation": "isSupplementTo"
+    }
+  ]
+}

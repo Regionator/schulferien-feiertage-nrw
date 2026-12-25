@@ -1,0 +1,251 @@
+{
+  "name": "schulferien-feiertage-nrw",
+  "title": "Schulferien und gesetzliche Feiertage in Nordrhein-Westfalen 2025 bis 2030",
+  "version": "1.0.0",
+  "created": "2026-12-25T00:00:00Z",
+  "homepage": "https://ferien-nrw.com/",
+  "keywords": [
+    "Schulferien",
+    "Ferientermine",
+    "Feiertage",
+    "Nordrhein-Westfalen",
+    "NRW",
+    "school holidays",
+    "public holidays",
+    "Germany"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Namensnennung 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Hubert Assai, Ferien NRW",
+      "path": "https://ferien-nrw.com/",
+      "role": "author"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ferienordnung NRW (BASS 12-65 Nr. 1)",
+      "path": "https://bass.schule.nrw/19662.htm"
+    },
+    {
+      "title": "Feiertagsgesetz NW",
+      "path": "https://recht.nrw.de/lmi/owa/br_bes_text?sg=2&menu=1&bes_id=3367&aufgehoben=N&anw_nr=2"
+    }
+  ],
+  "resources": [
+    {
+      "name": "schulferien-nrw",
+      "path": "daten/schulferien-nrw.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "schuljahr",
+            "type": "string",
+            "description": "Schuljahr, das mit den Sommerferien endet",
+            "constraints": {
+              "pattern": "\\d{4}/\\d{2}",
+              "required": true
+            }
+          },
+          {
+            "name": "ferien",
+            "type": "string",
+            "description": "Ferienart",
+            "constraints": {
+              "enum": [
+                "Osterferien",
+                "Pfingstferien",
+                "Sommerferien",
+                "Herbstferien",
+                "Weihnachtsferien"
+              ],
+              "required": true
+            }
+          },
+          {
+            "name": "erster_ferientag",
+            "type": "date",
+            "description": "Erster Ferientag, amtlich",
+            "constraints": {
+              "unique": true,
+              "required": true
+            }
+          },
+          {
+            "name": "erster_wochentag",
+            "type": "string",
+            "description": "Wochentag des ersten Ferientags"
+          },
+          {
+            "name": "letzter_ferientag",
+            "type": "date",
+            "description": "Letzter Ferientag, amtlich",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "letzter_wochentag",
+            "type": "string",
+            "description": "Wochentag des letzten Ferientags"
+          },
+          {
+            "name": "kalendertage",
+            "type": "integer",
+            "description": "Tage vom ersten bis zum letzten Ferientag, mit Wochenenden und Feiertagen",
+            "constraints": {
+              "minimum": 1
+            }
+          },
+          {
+            "name": "schulfreie_werktage",
+            "type": "integer",
+            "description": "Montag bis Freitag ohne gesetzliche Feiertage",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "erster_schultag_danach",
+            "type": "date",
+            "description": "Nächster Tag von Montag bis Freitag, der kein Feiertag ist; bewegliche Ferientage nicht berücksichtigt"
+          }
+        ],
+        "primaryKey": [
+          "erster_ferientag"
+        ]
+      }
+    },
+    {
+      "name": "feiertage-nrw",
+      "path": "daten/feiertage-nrw.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "jahr",
+            "type": "integer",
+            "description": "Kalenderjahr",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "datum",
+            "type": "date",
+            "description": "Datum",
+            "constraints": {
+              "unique": true,
+              "required": true
+            }
+          },
+          {
+            "name": "wochentag",
+            "type": "string",
+            "description": "Wochentag"
+          },
+          {
+            "name": "feiertag",
+            "type": "string",
+            "description": "Name des Feiertags",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "art",
+            "type": "string",
+            "description": "fest oder beweglich",
+            "constraints": {
+              "enum": [
+                "fest",
+                "beweglich"
+              ]
+            }
+          },
+          {
+            "name": "am_wochenende",
+            "type": "boolean",
+            "trueValues": [
+              "ja"
+            ],
+            "falseValues": [
+              "nein"
+            ],
+            "description": "Samstag oder Sonntag"
+          },
+          {
+            "name": "in_ferien",
+            "type": "string",
+            "description": "Ferien, in die der Tag fällt, sonst leer"
+          }
+        ],
+        "primaryKey": [
+          "datum"
+        ]
+      }
+    },
+    {
+      "name": "bewegliche-ferientage-nrw",
+      "path": "daten/bewegliche-ferientage-nrw.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "schuljahr",
+            "type": "string",
+            "description": "Schuljahr",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "anzahl",
+            "type": "integer",
+            "description": "Zahl der beweglichen Ferientage, die jede Schule selbst festlegt",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": [
+          "schuljahr"
+        ]
+      }
+    },
+    {
+      "name": "ferien-und-feiertage-nrw",
+      "path": "daten/ferien-und-feiertage-nrw.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "schulferien-kalender",
+      "path": "daten/schulferien-nrw.ics",
+      "format": "ics",
+      "mediatype": "text/calendar",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "feiertage-kalender",
+      "path": "daten/feiertage-nrw.ics",
+      "format": "ics",
+      "mediatype": "text/calendar",
+      "encoding": "utf-8"
+    }
+  ]
+}

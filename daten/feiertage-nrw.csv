@@ -1,0 +1,67 @@
+jahr,datum,wochentag,feiertag,art,am_wochenende,in_ferien
+2025,2025-01-01,Mittwoch,Neujahrstag,fest,nein,Weihnachtsferien
+2025,2025-04-18,Freitag,Karfreitag,beweglich,nein,Osterferien
+2025,2025-04-21,Montag,Ostermontag,beweglich,nein,Osterferien
+2025,2025-05-01,Donnerstag,"Tag der Arbeit",fest,nein,
+2025,2025-05-29,Donnerstag,"Christi Himmelfahrt",beweglich,nein,
+2025,2025-06-09,Montag,Pfingstmontag,beweglich,nein,
+2025,2025-06-19,Donnerstag,Fronleichnam,beweglich,nein,
+2025,2025-10-03,Freitag,"Tag der Deutschen Einheit",fest,nein,
+2025,2025-11-01,Samstag,Allerheiligen,fest,ja,
+2025,2025-12-25,Donnerstag,"1. Weihnachtstag",fest,nein,Weihnachtsferien
+2025,2025-12-26,Freitag,"2. Weihnachtstag",fest,nein,Weihnachtsferien
+2026,2026-01-01,Donnerstag,Neujahrstag,fest,nein,Weihnachtsferien
+2026,2026-04-03,Freitag,Karfreitag,beweglich,nein,Osterferien
+2026,2026-04-06,Montag,Ostermontag,beweglich,nein,Osterferien
+2026,2026-05-01,Freitag,"Tag der Arbeit",fest,nein,
+2026,2026-05-14,Donnerstag,"Christi Himmelfahrt",beweglich,nein,
+2026,2026-05-25,Montag,Pfingstmontag,beweglich,nein,
+2026,2026-06-04,Donnerstag,Fronleichnam,beweglich,nein,
+2026,2026-10-03,Samstag,"Tag der Deutschen Einheit",fest,ja,
+2026,2026-11-01,Sonntag,Allerheiligen,fest,ja,
+2026,2026-12-25,Freitag,"1. Weihnachtstag",fest,nein,Weihnachtsferien
+2026,2026-12-26,Samstag,"2. Weihnachtstag",fest,ja,Weihnachtsferien
+2027,2027-01-01,Freitag,Neujahrstag,fest,nein,Weihnachtsferien
+2027,2027-03-26,Freitag,Karfreitag,beweglich,nein,Osterferien
+2027,2027-03-29,Montag,Ostermontag,beweglich,nein,Osterferien
+2027,2027-05-01,Samstag,"Tag der Arbeit",fest,ja,
+2027,2027-05-06,Donnerstag,"Christi Himmelfahrt",beweglich,nein,
+2027,2027-05-17,Montag,Pfingstmontag,beweglich,nein,
+2027,2027-05-27,Donnerstag,Fronleichnam,beweglich,nein,
+2027,2027-10-03,Sonntag,"Tag der Deutschen Einheit",fest,ja,
+2027,2027-11-01,Montag,Allerheiligen,fest,nein,Herbstferien
+2027,2027-12-25,Samstag,"1. Weihnachtstag",fest,ja,Weihnachtsferien
+2027,2027-12-26,Sonntag,"2. Weihnachtstag",fest,ja,Weihnachtsferien
+2028,2028-01-01,Samstag,Neujahrstag,fest,ja,Weihnachtsferien
+2028,2028-04-14,Freitag,Karfreitag,beweglich,nein,Osterferien
+2028,2028-04-17,Montag,Ostermontag,beweglich,nein,Osterferien
+2028,2028-05-01,Montag,"Tag der Arbeit",fest,nein,
+2028,2028-05-25,Donnerstag,"Christi Himmelfahrt",beweglich,nein,
+2028,2028-06-05,Montag,Pfingstmontag,beweglich,nein,
+2028,2028-06-15,Donnerstag,Fronleichnam,beweglich,nein,
+2028,2028-10-03,Dienstag,"Tag der Deutschen Einheit",fest,nein,
+2028,2028-11-01,Mittwoch,Allerheiligen,fest,nein,Herbstferien
+2028,2028-12-25,Montag,"1. Weihnachtstag",fest,nein,Weihnachtsferien
+2028,2028-12-26,Dienstag,"2. Weihnachtstag",fest,nein,Weihnachtsferien
+2029,2029-01-01,Montag,Neujahrstag,fest,nein,Weihnachtsferien
+2029,2029-03-30,Freitag,Karfreitag,beweglich,nein,Osterferien
+2029,2029-04-02,Montag,Ostermontag,beweglich,nein,Osterferien
+2029,2029-05-01,Dienstag,"Tag der Arbeit",fest,nein,
+2029,2029-05-10,Donnerstag,"Christi Himmelfahrt",beweglich,nein,
+2029,2029-05-21,Montag,Pfingstmontag,beweglich,nein,
+2029,2029-05-31,Donnerstag,Fronleichnam,beweglich,nein,
+2029,2029-10-03,Mittwoch,"Tag der Deutschen Einheit",fest,nein,
+2029,2029-11-01,Donnerstag,Allerheiligen,fest,nein,
+2029,2029-12-25,Dienstag,"1. Weihnachtstag",fest,nein,Weihnachtsferien
+2029,2029-12-26,Mittwoch,"2. Weihnachtstag",fest,nein,Weihnachtsferien
+2030,2030-01-01,Dienstag,Neujahrstag,fest,nein,Weihnachtsferien
+2030,2030-04-19,Freitag,Karfreitag,beweglich,nein,Osterferien
+2030,2030-04-22,Montag,Ostermontag,beweglich,nein,Osterferien
+2030,2030-05-01,Mittwoch,"Tag der Arbeit",fest,nein,
+2030,2030-05-30,Donnerstag,"Christi Himmelfahrt",beweglich,nein,
+2030,2030-06-10,Montag,Pfingstmontag,beweglich,nein,
+2030,2030-06-20,Donnerstag,Fronleichnam,beweglich,nein,
+2030,2030-10-03,Donnerstag,"Tag der Deutschen Einheit",fest,nein,
+2030,2030-11-01,Freitag,Allerheiligen,fest,nein,
+2030,2030-12-25,Mittwoch,"1. Weihnachtstag",fest,nein,
+2030,2030-12-26,Donnerstag,"2. Weihnachtstag",fest,nein,

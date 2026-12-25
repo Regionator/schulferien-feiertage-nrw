@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Bitte nenne bei Nutzung diese Quelle."
+type: dataset
+title: "Schulferien und gesetzliche Feiertage in Nordrhein-Westfalen 2025 bis 2030"
+authors:
+  - family-names: Assai
+    given-names: Hubert
+    affiliation: "Ferien NRW (ferien-nrw.com)"
+version: 1.0.0
+date-released: 2026-12-25
+license: CC-BY-4.0
+url: "https://ferien-nrw.com/"
+keywords:
+  - Schulferien
+  - Feiertage
+  - Nordrhein-Westfalen
+  - NRW

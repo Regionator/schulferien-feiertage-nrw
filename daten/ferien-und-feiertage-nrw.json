@@ -1,0 +1,942 @@
+{
+    "titel": "Schulferien und gesetzliche Feiertage in Nordrhein-Westfalen 2025 bis 2030",
+    "fassung": "1.0.0",
+    "stand": "2026-12-25",
+    "lizenz": "CC-BY-4.0",
+    "namensnennung": "Ferien NRW, https://ferien-nrw.com/",
+    "quellen": {
+        "schulferien": {
+            "name": "BASS 12-65 Nr. 1 – Ordnung der Ferien für die Schuljahre 2024/2025 bis 2029/2030",
+            "url": "https://bass.schule.nrw/19662.htm"
+        },
+        "feiertage": {
+            "name": "Gesetz über die Sonn- und Feiertage (Feiertagsgesetz NW)",
+            "url": "https://recht.nrw.de/lmi/owa/br_bes_text?sg=2&menu=1&bes_id=3367&aufgehoben=N&anw_nr=2"
+        }
+    },
+    "noch_nicht_festgelegt": [
+        "Herbstferien 2030",
+        "Weihnachtsferien 2030/31"
+    ],
+    "schulferien": [
+        {
+            "schuljahr": "2024/25",
+            "ferien": "Weihnachtsferien",
+            "erster_ferientag": "2024-12-23",
+            "erster_wochentag": "Montag",
+            "letzter_ferientag": "2025-01-06",
+            "letzter_wochentag": "Montag",
+            "kalendertage": 15,
+            "schulfreie_werktage": 8,
+            "erster_schultag_danach": "2025-01-07"
+        },
+        {
+            "schuljahr": "2024/25",
+            "ferien": "Osterferien",
+            "erster_ferientag": "2025-04-14",
+            "erster_wochentag": "Montag",
+            "letzter_ferientag": "2025-04-26",
+            "letzter_wochentag": "Samstag",
+            "kalendertage": 13,
+            "schulfreie_werktage": 8,
+            "erster_schultag_danach": "2025-04-28"
+        },
+        {
+            "schuljahr": "2024/25",
+            "ferien": "Pfingstferien",
+            "erster_ferientag": "2025-06-10",
+            "erster_wochentag": "Dienstag",
+            "letzter_ferientag": "2025-06-10",
+            "letzter_wochentag": "Dienstag",
+            "kalendertage": 1,
+            "schulfreie_werktage": 1,
+            "erster_schultag_danach": "2025-06-11"
+        },
+        {
+            "schuljahr": "2024/25",
+            "ferien": "Sommerferien",
+            "erster_ferientag": "2025-07-14",
+            "erster_wochentag": "Montag",
+            "letzter_ferientag": "2025-08-26",
+            "letzter_wochentag": "Dienstag",
+            "kalendertage": 44,
+            "schulfreie_werktage": 32,
+            "erster_schultag_danach": "2025-08-27"
+        },
+        {
+            "schuljahr": "2025/26",
+            "ferien": "Herbstferien",
+            "erster_ferientag": "2025-10-13",
+            "erster_wochentag": "Montag",
+            "letzter_ferientag": "2025-10-25",
+            "letzter_wochentag": "Samstag",
+            "kalendertage": 13,
+            "schulfreie_werktage": 10,
+            "erster_schultag_danach": "2025-10-27"
+        },
+        {
+            "schuljahr": "2025/26",
+            "ferien": "Weihnachtsferien",
+            "erster_ferientag": "2025-12-22",
+            "erster_wochentag": "Montag",
+            "letzter_ferientag": "2026-01-06",
+            "letzter_wochentag": "Dienstag",
+            "kalendertage": 16,
+            "schulfreie_werktage": 9,
+            "erster_schultag_danach": "2026-01-07"
+        },
+        {
+            "schuljahr": "2025/26",
+            "ferien": "Osterferien",
+            "erster_ferientag": "2026-03-30",
+            "erster_wochentag": "Montag",
+            "letzter_ferientag": "2026-04-11",
+            "letzter_wochentag": "Samstag",
+            "kalendertage": 13,
+            "schulfreie_werktage": 8,
+            "erster_schultag_danach": "2026-04-13"
+        },
+        {
+            "schuljahr": "2025/26",
+            "ferien": "Pfingstferien",
+            "erster_ferientag": "2026-05-26",
+            "erster_wochentag": "Dienstag",
+            "letzter_ferientag": "2026-05-26",
+            "letzter_wochentag": "Dienstag",
+            "kalendertage": 1,
+            "schulfreie_werktage": 1,
+            "erster_schultag_danach": "2026-05-27"
+        },
+        {
+            "schuljahr": "2025/26",
+            "ferien": "Sommerferien",
+            "erster_ferientag": "2026-07-20",
+            "erster_wochentag": "Montag",
+            "letzter_ferientag": "2026-09-01",
+            "letzter_wochentag": "Dienstag",
+            "kalendertage": 44,
+            "schulfreie_werktage": 32,
+            "erster_schultag_danach": "2026-09-02"
+        },
+        {
+            "schuljahr": "2026/27",
+            "ferien": "Herbstferien",
+            "erster_ferientag": "2026-10-17",
+            "erster_wochentag": "Samstag",
+            "letzter_ferientag": "2026-10-31",
+            "letzter_wochentag": "Samstag",
+            "kalendertage": 15,
+            "schulfreie_werktage": 10,
+            "erster_schultag_danach": "2026-11-02"
+        },
+        {
+            "schuljahr": "2026/27",
+            "ferien": "Weihnachtsferien",
+            "erster_ferientag": "2026-12-23",
+            "erster_wochentag": "Mittwoch",
+            "letzter_ferientag": "2027-01-06",
+            "letzter_wochentag": "Mittwoch",
+            "kalendertage": 15,
+            "schulfreie_werktage": 9,
+            "erster_schultag_danach": "2027-01-07"
+        },
+        {
+            "schuljahr": "2026/27",
+            "ferien": "Osterferien",
+            "erster_ferientag": "2027-03-22",
+            "erster_wochentag": "Montag",
+            "letzter_ferientag": "2027-04-03",
+            "letzter_wochentag": "Samstag",
+            "kalendertage": 13,
+            "schulfreie_werktage": 8,
+            "erster_schultag_danach": "2027-04-05"
+        },
+        {
+            "schuljahr": "2026/27",
+            "ferien": "Pfingstferien",
+            "erster_ferientag": "2027-05-18",
+            "erster_wochentag": "Dienstag",
+            "letzter_ferientag": "2027-05-18",
+            "letzter_wochentag": "Dienstag",
+            "kalendertage": 1,
+            "schulfreie_werktage": 1,
+            "erster_schultag_danach": "2027-05-19"
+        },
+        {
+            "schuljahr": "2026/27",
+            "ferien": "Sommerferien",
+            "erster_ferientag": "2027-07-19",
+            "erster_wochentag": "Montag",
+            "letzter_ferientag": "2027-08-31",
+            "letzter_wochentag": "Dienstag",
+            "kalendertage": 44,
+            "schulfreie_werktage": 32,
+            "erster_schultag_danach": "2027-09-01"
+        },
+        {
+            "schuljahr": "2027/28",
+            "ferien": "Herbstferien",
+            "erster_ferientag": "2027-10-23",
+            "erster_wochentag": "Samstag",
+            "letzter_ferientag": "2027-11-06",
+            "letzter_wochentag": "Samstag",
+            "kalendertage": 15,
+            "schulfreie_werktage": 9,
+            "erster_schultag_danach": "2027-11-08"
+        },
+        {
+            "schuljahr": "2027/28",
+            "ferien": "Weihnachtsferien",
+            "erster_ferientag": "2027-12-24",
+            "erster_wochentag": "Freitag",
+            "letzter_ferientag": "2028-01-08",
+            "letzter_wochentag": "Samstag",
+            "kalendertage": 16,
+            "schulfreie_werktage": 11,
+            "erster_schultag_danach": "2028-01-10"
+        },
+        {
+            "schuljahr": "2027/28",
+            "ferien": "Osterferien",
+            "erster_ferientag": "2028-04-10",
+            "erster_wochentag": "Montag",
+            "letzter_ferientag": "2028-04-22",
+            "letzter_wochentag": "Samstag",
+            "kalendertage": 13,
+            "schulfreie_werktage": 8,
+            "erster_schultag_danach": "2028-04-24"
+        },
+        {
+            "schuljahr": "2027/28",
+            "ferien": "Sommerferien",
+            "erster_ferientag": "2028-07-10",
+            "erster_wochentag": "Montag",
+            "letzter_ferientag": "2028-08-22",
+            "letzter_wochentag": "Dienstag",
+            "kalendertage": 44,
+            "schulfreie_werktage": 32,
+            "erster_schultag_danach": "2028-08-23"
+        },
+        {
+            "schuljahr": "2028/29",
+            "ferien": "Herbstferien",
+            "erster_ferientag": "2028-10-23",
+            "erster_wochentag": "Montag",
+            "letzter_ferientag": "2028-11-04",
+            "letzter_wochentag": "Samstag",
+            "kalendertage": 13,
+            "schulfreie_werktage": 9,
+            "erster_schultag_danach": "2028-11-06"
+        },
+        {
+            "schuljahr": "2028/29",
+            "ferien": "Weihnachtsferien",
+            "erster_ferientag": "2028-12-21",
+            "erster_wochentag": "Donnerstag",
+            "letzter_ferientag": "2029-01-05",
+            "letzter_wochentag": "Freitag",
+            "kalendertage": 16,
+            "schulfreie_werktage": 9,
+            "erster_schultag_danach": "2029-01-08"
+        },
+        {
+            "schuljahr": "2028/29",
+            "ferien": "Osterferien",
+            "erster_ferientag": "2029-03-26",
+            "erster_wochentag": "Montag",
+            "letzter_ferientag": "2029-04-07",
+            "letzter_wochentag": "Samstag",
+            "kalendertage": 13,
+            "schulfreie_werktage": 8,
+            "erster_schultag_danach": "2029-04-09"
+        },
+        {
+            "schuljahr": "2028/29",
+            "ferien": "Pfingstferien",
+            "erster_ferientag": "2029-05-22",
+            "erster_wochentag": "Dienstag",
+            "letzter_ferientag": "2029-05-22",
+            "letzter_wochentag": "Dienstag",
+            "kalendertage": 1,
+            "schulfreie_werktage": 1,
+            "erster_schultag_danach": "2029-05-23"
+        },
+        {
+            "schuljahr": "2028/29",
+            "ferien": "Sommerferien",
+            "erster_ferientag": "2029-07-02",
+            "erster_wochentag": "Montag",
+            "letzter_ferientag": "2029-08-14",
+            "letzter_wochentag": "Dienstag",
+            "kalendertage": 44,
+            "schulfreie_werktage": 32,
+            "erster_schultag_danach": "2029-08-15"
+        },
+        {
+            "schuljahr": "2029/30",
+            "ferien": "Herbstferien",
+            "erster_ferientag": "2029-10-15",
+            "erster_wochentag": "Montag",
+            "letzter_ferientag": "2029-10-27",
+            "letzter_wochentag": "Samstag",
+            "kalendertage": 13,
+            "schulfreie_werktage": 10,
+            "erster_schultag_danach": "2029-10-29"
+        },
+        {
+            "schuljahr": "2029/30",
+            "ferien": "Weihnachtsferien",
+            "erster_ferientag": "2029-12-20",
+            "erster_wochentag": "Donnerstag",
+            "letzter_ferientag": "2030-01-04",
+            "letzter_wochentag": "Freitag",
+            "kalendertage": 16,
+            "schulfreie_werktage": 9,
+            "erster_schultag_danach": "2030-01-07"
+        },
+        {
+            "schuljahr": "2029/30",
+            "ferien": "Osterferien",
+            "erster_ferientag": "2030-04-15",
+            "erster_wochentag": "Montag",
+            "letzter_ferientag": "2030-04-27",
+            "letzter_wochentag": "Samstag",
+            "kalendertage": 13,
+            "schulfreie_werktage": 8,
+            "erster_schultag_danach": "2030-04-29"
+        },
+        {
+            "schuljahr": "2029/30",
+            "ferien": "Sommerferien",
+            "erster_ferientag": "2030-06-24",
+            "erster_wochentag": "Montag",
+            "letzter_ferientag": "2030-08-06",
+            "letzter_wochentag": "Dienstag",
+            "kalendertage": 44,
+            "schulfreie_werktage": 32,
+            "erster_schultag_danach": "2030-08-07"
+        }
+    ],
+    "feiertage": [
+        {
+            "jahr": 2025,
+            "datum": "2025-01-01",
+            "wochentag": "Mittwoch",
+            "feiertag": "Neujahrstag",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": "Weihnachtsferien"
+        },
+        {
+            "jahr": 2025,
+            "datum": "2025-04-18",
+            "wochentag": "Freitag",
+            "feiertag": "Karfreitag",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": "Osterferien"
+        },
+        {
+            "jahr": 2025,
+            "datum": "2025-04-21",
+            "wochentag": "Montag",
+            "feiertag": "Ostermontag",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": "Osterferien"
+        },
+        {
+            "jahr": 2025,
+            "datum": "2025-05-01",
+            "wochentag": "Donnerstag",
+            "feiertag": "Tag der Arbeit",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2025,
+            "datum": "2025-05-29",
+            "wochentag": "Donnerstag",
+            "feiertag": "Christi Himmelfahrt",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2025,
+            "datum": "2025-06-09",
+            "wochentag": "Montag",
+            "feiertag": "Pfingstmontag",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2025,
+            "datum": "2025-06-19",
+            "wochentag": "Donnerstag",
+            "feiertag": "Fronleichnam",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2025,
+            "datum": "2025-10-03",
+            "wochentag": "Freitag",
+            "feiertag": "Tag der Deutschen Einheit",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2025,
+            "datum": "2025-11-01",
+            "wochentag": "Samstag",
+            "feiertag": "Allerheiligen",
+            "art": "fest",
+            "am_wochenende": true,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2025,
+            "datum": "2025-12-25",
+            "wochentag": "Donnerstag",
+            "feiertag": "1. Weihnachtstag",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": "Weihnachtsferien"
+        },
+        {
+            "jahr": 2025,
+            "datum": "2025-12-26",
+            "wochentag": "Freitag",
+            "feiertag": "2. Weihnachtstag",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": "Weihnachtsferien"
+        },
+        {
+            "jahr": 2026,
+            "datum": "2026-01-01",
+            "wochentag": "Donnerstag",
+            "feiertag": "Neujahrstag",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": "Weihnachtsferien"
+        },
+        {
+            "jahr": 2026,
+            "datum": "2026-04-03",
+            "wochentag": "Freitag",
+            "feiertag": "Karfreitag",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": "Osterferien"
+        },
+        {
+            "jahr": 2026,
+            "datum": "2026-04-06",
+            "wochentag": "Montag",
+            "feiertag": "Ostermontag",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": "Osterferien"
+        },
+        {
+            "jahr": 2026,
+            "datum": "2026-05-01",
+            "wochentag": "Freitag",
+            "feiertag": "Tag der Arbeit",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2026,
+            "datum": "2026-05-14",
+            "wochentag": "Donnerstag",
+            "feiertag": "Christi Himmelfahrt",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2026,
+            "datum": "2026-05-25",
+            "wochentag": "Montag",
+            "feiertag": "Pfingstmontag",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2026,
+            "datum": "2026-06-04",
+            "wochentag": "Donnerstag",
+            "feiertag": "Fronleichnam",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2026,
+            "datum": "2026-10-03",
+            "wochentag": "Samstag",
+            "feiertag": "Tag der Deutschen Einheit",
+            "art": "fest",
+            "am_wochenende": true,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2026,
+            "datum": "2026-11-01",
+            "wochentag": "Sonntag",
+            "feiertag": "Allerheiligen",
+            "art": "fest",
+            "am_wochenende": true,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2026,
+            "datum": "2026-12-25",
+            "wochentag": "Freitag",
+            "feiertag": "1. Weihnachtstag",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": "Weihnachtsferien"
+        },
+        {
+            "jahr": 2026,
+            "datum": "2026-12-26",
+            "wochentag": "Samstag",
+            "feiertag": "2. Weihnachtstag",
+            "art": "fest",
+            "am_wochenende": true,
+            "in_ferien": "Weihnachtsferien"
+        },
+        {
+            "jahr": 2027,
+            "datum": "2027-01-01",
+            "wochentag": "Freitag",
+            "feiertag": "Neujahrstag",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": "Weihnachtsferien"
+        },
+        {
+            "jahr": 2027,
+            "datum": "2027-03-26",
+            "wochentag": "Freitag",
+            "feiertag": "Karfreitag",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": "Osterferien"
+        },
+        {
+            "jahr": 2027,
+            "datum": "2027-03-29",
+            "wochentag": "Montag",
+            "feiertag": "Ostermontag",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": "Osterferien"
+        },
+        {
+            "jahr": 2027,
+            "datum": "2027-05-01",
+            "wochentag": "Samstag",
+            "feiertag": "Tag der Arbeit",
+            "art": "fest",
+            "am_wochenende": true,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2027,
+            "datum": "2027-05-06",
+            "wochentag": "Donnerstag",
+            "feiertag": "Christi Himmelfahrt",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2027,
+            "datum": "2027-05-17",
+            "wochentag": "Montag",
+            "feiertag": "Pfingstmontag",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2027,
+            "datum": "2027-05-27",
+            "wochentag": "Donnerstag",
+            "feiertag": "Fronleichnam",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2027,
+            "datum": "2027-10-03",
+            "wochentag": "Sonntag",
+            "feiertag": "Tag der Deutschen Einheit",
+            "art": "fest",
+            "am_wochenende": true,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2027,
+            "datum": "2027-11-01",
+            "wochentag": "Montag",
+            "feiertag": "Allerheiligen",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": "Herbstferien"
+        },
+        {
+            "jahr": 2027,
+            "datum": "2027-12-25",
+            "wochentag": "Samstag",
+            "feiertag": "1. Weihnachtstag",
+            "art": "fest",
+            "am_wochenende": true,
+            "in_ferien": "Weihnachtsferien"
+        },
+        {
+            "jahr": 2027,
+            "datum": "2027-12-26",
+            "wochentag": "Sonntag",
+            "feiertag": "2. Weihnachtstag",
+            "art": "fest",
+            "am_wochenende": true,
+            "in_ferien": "Weihnachtsferien"
+        },
+        {
+            "jahr": 2028,
+            "datum": "2028-01-01",
+            "wochentag": "Samstag",
+            "feiertag": "Neujahrstag",
+            "art": "fest",
+            "am_wochenende": true,
+            "in_ferien": "Weihnachtsferien"
+        },
+        {
+            "jahr": 2028,
+            "datum": "2028-04-14",
+            "wochentag": "Freitag",
+            "feiertag": "Karfreitag",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": "Osterferien"
+        },
+        {
+            "jahr": 2028,
+            "datum": "2028-04-17",
+            "wochentag": "Montag",
+            "feiertag": "Ostermontag",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": "Osterferien"
+        },
+        {
+            "jahr": 2028,
+            "datum": "2028-05-01",
+            "wochentag": "Montag",
+            "feiertag": "Tag der Arbeit",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2028,
+            "datum": "2028-05-25",
+            "wochentag": "Donnerstag",
+            "feiertag": "Christi Himmelfahrt",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2028,
+            "datum": "2028-06-05",
+            "wochentag": "Montag",
+            "feiertag": "Pfingstmontag",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2028,
+            "datum": "2028-06-15",
+            "wochentag": "Donnerstag",
+            "feiertag": "Fronleichnam",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2028,
+            "datum": "2028-10-03",
+            "wochentag": "Dienstag",
+            "feiertag": "Tag der Deutschen Einheit",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2028,
+            "datum": "2028-11-01",
+            "wochentag": "Mittwoch",
+            "feiertag": "Allerheiligen",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": "Herbstferien"
+        },
+        {
+            "jahr": 2028,
+            "datum": "2028-12-25",
+            "wochentag": "Montag",
+            "feiertag": "1. Weihnachtstag",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": "Weihnachtsferien"
+        },
+        {
+            "jahr": 2028,
+            "datum": "2028-12-26",
+            "wochentag": "Dienstag",
+            "feiertag": "2. Weihnachtstag",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": "Weihnachtsferien"
+        },
+        {
+            "jahr": 2029,
+            "datum": "2029-01-01",
+            "wochentag": "Montag",
+            "feiertag": "Neujahrstag",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": "Weihnachtsferien"
+        },
+        {
+            "jahr": 2029,
+            "datum": "2029-03-30",
+            "wochentag": "Freitag",
+            "feiertag": "Karfreitag",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": "Osterferien"
+        },
+        {
+            "jahr": 2029,
+            "datum": "2029-04-02",
+            "wochentag": "Montag",
+            "feiertag": "Ostermontag",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": "Osterferien"
+        },
+        {
+            "jahr": 2029,
+            "datum": "2029-05-01",
+            "wochentag": "Dienstag",
+            "feiertag": "Tag der Arbeit",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2029,
+            "datum": "2029-05-10",
+            "wochentag": "Donnerstag",
+            "feiertag": "Christi Himmelfahrt",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2029,
+            "datum": "2029-05-21",
+            "wochentag": "Montag",
+            "feiertag": "Pfingstmontag",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2029,
+            "datum": "2029-05-31",
+            "wochentag": "Donnerstag",
+            "feiertag": "Fronleichnam",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2029,
+            "datum": "2029-10-03",
+            "wochentag": "Mittwoch",
+            "feiertag": "Tag der Deutschen Einheit",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2029,
+            "datum": "2029-11-01",
+            "wochentag": "Donnerstag",
+            "feiertag": "Allerheiligen",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2029,
+            "datum": "2029-12-25",
+            "wochentag": "Dienstag",
+            "feiertag": "1. Weihnachtstag",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": "Weihnachtsferien"
+        },
+        {
+            "jahr": 2029,
+            "datum": "2029-12-26",
+            "wochentag": "Mittwoch",
+            "feiertag": "2. Weihnachtstag",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": "Weihnachtsferien"
+        },
+        {
+            "jahr": 2030,
+            "datum": "2030-01-01",
+            "wochentag": "Dienstag",
+            "feiertag": "Neujahrstag",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": "Weihnachtsferien"
+        },
+        {
+            "jahr": 2030,
+            "datum": "2030-04-19",
+            "wochentag": "Freitag",
+            "feiertag": "Karfreitag",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": "Osterferien"
+        },
+        {
+            "jahr": 2030,
+            "datum": "2030-04-22",
+            "wochentag": "Montag",
+            "feiertag": "Ostermontag",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": "Osterferien"
+        },
+        {
+            "jahr": 2030,
+            "datum": "2030-05-01",
+            "wochentag": "Mittwoch",
+            "feiertag": "Tag der Arbeit",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2030,
+            "datum": "2030-05-30",
+            "wochentag": "Donnerstag",
+            "feiertag": "Christi Himmelfahrt",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2030,
+            "datum": "2030-06-10",
+            "wochentag": "Montag",
+            "feiertag": "Pfingstmontag",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2030,
+            "datum": "2030-06-20",
+            "wochentag": "Donnerstag",
+            "feiertag": "Fronleichnam",
+            "art": "beweglich",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2030,
+            "datum": "2030-10-03",
+            "wochentag": "Donnerstag",
+            "feiertag": "Tag der Deutschen Einheit",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2030,
+            "datum": "2030-11-01",
+            "wochentag": "Freitag",
+            "feiertag": "Allerheiligen",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2030,
+            "datum": "2030-12-25",
+            "wochentag": "Mittwoch",
+            "feiertag": "1. Weihnachtstag",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": null
+        },
+        {
+            "jahr": 2030,
+            "datum": "2030-12-26",
+            "wochentag": "Donnerstag",
+            "feiertag": "2. Weihnachtstag",
+            "art": "fest",
+            "am_wochenende": false,
+            "in_ferien": null
+        }
+    ],
+    "bewegliche_ferientage": [
+        {
+            "schuljahr": "2024/25",
+            "anzahl": 4
+        },
+        {
+            "schuljahr": "2025/26",
+            "anzahl": 3
+        },
+        {
+            "schuljahr": "2026/27",
+            "anzahl": 3
+        },
+        {
+            "schuljahr": "2027/28",
+            "anzahl": 3
+        },
+        {
+            "schuljahr": "2028/29",
+            "anzahl": 4
+        },
+        {
+            "schuljahr": "2029/30",
+            "anzahl": 4
+        }
+    ]
+}
